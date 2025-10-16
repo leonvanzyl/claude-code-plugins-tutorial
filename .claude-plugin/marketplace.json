@@ -1,0 +1,22 @@
+{
+ "name": "leon-demo-marketplace",
+ "owner": {
+    "name": "Leon van Zyl",
+    "email": "leon.vanzyl@gmail.com",
+    "url": "https://github.com/leonvanzyl"
+  },
+  "metadata": {
+    "description": "Marketplace for people wanting to build cool websites.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+        "name": "website-dev",
+        "source": "./plugins/website-dev",
+        "description": "Commands, Agents, Hooks and Tools for building Websites.",
+        "version": "1.0.0",
+        "category": "web design",
+        "keywords": ["web design"]
+    }
+  ]
+}

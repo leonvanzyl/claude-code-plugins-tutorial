@@ -1,0 +1,9 @@
+{
+    "name": "website-dev",
+    "description": "Commands, Agents, Hooks and Tools for building Websites.",
+    "version": "1.0.0",
+    "author": {
+        "name": "Leon van Zyl",
+        "email": "leon.vanzyl@gmail.com"
+    }
+}
